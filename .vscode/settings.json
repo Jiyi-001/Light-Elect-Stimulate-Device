@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "serial.h": "c",
+        "device.h": "c",
+        "delay.h": "c",
+        "myi2c.h": "c",
+        "oled.h": "c",
+        "dac53401.h": "c",
+        "tpl0501.h": "c",
+        "stm32f10x.h": "c",
+        "store.h": "c"
+    }
+}
