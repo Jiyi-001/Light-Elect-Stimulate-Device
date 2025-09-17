@@ -1,10 +1,127 @@
-//#include "stm32f10x.h"                  // Device header
-//#include "Delay.h"
-//#include "OLED.h"
-//#include "TPL0501.h"
-//#include "DAC53401.h"
-//#include "Timer.h"
-//#include "menu.h"
+#include "stm32f10x.h"                  // Device header
+#include "Delay.h"
+#include "Serial.h"
+#include "Device.h"
+#include "DAC53401.h"
+#include "TPL0501.h"
+#include "DAC53401_Reg.h"
+
+// 外部变量声明
+extern uint8_t state_flag;
+extern uint8_t Channel_select;
+extern uint8_t Light_WaveLength;
+extern uint8_t Frequency_Light;
+extern uint8_t Power_Light;
+extern uint8_t Amp_Electic_int;
+extern uint16_t Amp_Electic_float;
+extern uint8_t Frequency_Electic;
+extern uint8_t Time_out;
+extern uint16_t Count_1s;
+extern uint16_t total_Count;
+
+// 按键初始化函数
+void Key_Init(void)
+{
+    RCC_APB2PeriphClockCmd(RCC_APB2Periph_GPIOB, ENABLE);
+    RCC_APB2PeriphClockCmd(RCC_APB2Periph_AFIO, ENABLE);
+    
+    GPIO_InitTypeDef GPIO_InitStructure;
+    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_IPU;  // 上拉输入
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_15;
+    GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;
+    GPIO_Init(GPIOB, &GPIO_InitStructure);
+    
+    // 配置外部中断
+    GPIO_EXTILineConfig(GPIO_PortSourceGPIOB, GPIO_PinSource15);
+    
+    EXTI_InitTypeDef EXTI_InitStructure;
+    EXTI_InitStructure.EXTI_Line = GPIO_Pin_15;
+    EXTI_InitStructure.EXTI_LineCmd = ENABLE;
+    EXTI_InitStructure.EXTI_Mode = EXTI_Mode_Interrupt;
+    EXTI_InitStructure.EXTI_Trigger = EXTI_Trigger_Falling;  // 下降沿触发
+    EXTI_Init(&EXTI_InitStructure);
+    
+    // 配置NVIC
+    NVIC_InitTypeDef NVIC_InitStructure;
+    NVIC_InitStructure.NVIC_IRQChannel = EXTI15_10_IRQn;
+    NVIC_InitStructure.NVIC_IRQChannelCmd = ENABLE;
+    NVIC_InitStructure.NVIC_IRQChannelPreemptionPriority = 2;
+    NVIC_InitStructure.NVIC_IRQChannelSubPriority = 1;
+    NVIC_Init(&NVIC_InitStructure);
+    
+    Serial_SendString("PB15 Key initialized\n");
+}
+
+// 按键启动治疗函数
+void Key_Start_Treatment(void)
+{
+    // 检查是否有有效的治疗参数
+    if(Channel_select == 0 || Light_WaveLength == 0)
+    {
+        Serial_SendString("No valid treatment parameters! Please configure first.\n");
+        return;
+    }
+    
+    // 调用与C005指令相同的功能
+    Mode_Set();
+    
+    Serial_SendString("Treatment started by key press\n");
+}
+
+// 按键停止治疗函数
+void Key_Stop_Treatment(void)
+{
+    // 停止所有定时器
+    TIM_Cmd(TIM2, DISABLE);
+    TIM_Cmd(TIM3, DISABLE);
+    TIM_Cmd(TIM4, DISABLE);
+    TIM_Cmd(TIM5, DISABLE);
+    
+    // 停止刺激输出
+    Write_Channel1_CurrentValue(0x00, 0x012C);
+    Write_Channel2_CurrentValue(0x00, 0x012C);
+    DAC53401_WriteReg_Channel1(DAC_DATA, 0x00, 0x00);
+    DAC53401_WriteReg_Channel2(DAC_DATA, 0x00, 0x00);
+    
+    // 重置状态
+    Count_1s = 0;
+    Channel_select = 0;
+    state_flag = 1;
+    
+    // 发送治疗结束时间
+    Send_Treatment_End_Time();
+    
+    Serial_SendString("Treatment stopped by key press\n");
+    Serial_SendString("Waiting for command...\n");
+}
+
+// PB15按键中断处理函数（需要在Power_probe.c中调用）
+void Key_EXTI15_Handler(void)
+{
+    if(EXTI_GetITStatus(EXTI_Line15) == SET)
+    {
+        // 防抖延时
+        Delay_ms(50);
+        
+        // 再次确认按键状态
+        if(GPIO_ReadInputDataBit(GPIOB, GPIO_Pin_15) == 0)
+        {
+            if(state_flag == 1)  // 待机状态
+            {
+                // 启动治疗
+                Key_Start_Treatment();
+            }
+            else if(state_flag == 3)  // 治疗中状态
+            {
+                // 停止治疗
+                Key_Stop_Treatment();
+            }
+        }
+        
+        EXTI_ClearITPendingBit(EXTI_Line15);
+    }
+}
+
 //
 //#define  Delay_time  200
 //

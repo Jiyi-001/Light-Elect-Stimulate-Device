@@ -35,3 +35,4 @@
 .\objects\serial.o: .\System\Delay.h
 .\objects\serial.o: Hardware\Serial.h
 .\objects\serial.o: Hardware\Device.h
+.\objects\serial.o: Hardware\RTC.h

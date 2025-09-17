@@ -35,7 +35,7 @@ I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
 I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
 F (.\start\system_stm32f10x.h)(0x4D783CAA)()
-F (.\start\startup_stm32f10x_hd.s)(0x67CA8873)(--cpu Cortex-M3 -g --apcs=interwork -ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include--pd "__UVISION_VERSION SETA 537" --pd "STM32F10X_HD SETA 1"--list .\listings\startup_stm32f10x_hd.lst --xref -o .\objects\startup_stm32f10x_hd.o --depend .\objects\startup_stm32f10x_hd.d)
+F (.\start\startup_stm32f10x_hd.s)(0x67CA8874)(--cpu Cortex-M3 -g --apcs=interwork -ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include--pd "__UVISION_VERSION SETA 537" --pd "STM32F10X_HD SETA 1"--list .\listings\startup_stm32f10x_hd.lst --xref -o .\objects\startup_stm32f10x_hd.o --depend .\objects\startup_stm32f10x_hd.d)
 F (.\Library\misc.c)(0x4D783BB4)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\misc.o --omf_browse .\objects\misc.crf --depend .\objects\misc.d)
 I (Library\misc.h)(0x4D783BB4)
 I (.\start\stm32f10x.h)(0x4D783CB4)
@@ -726,7 +726,7 @@ I (.\Library\stm32f10x_tim.h)(0x4D783BB4)
 I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
 I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
-F (.\User\main.c)(0x67CBB0CD)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+F (.\User\main.c)(0x68C8CCB8)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
 I (.\start\stm32f10x.h)(0x4D783CB4)
 I (.\start\core_cm3.h)(0x4D523B58)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
@@ -755,19 +755,21 @@ I (.\Library\stm32f10x_tim.h)(0x4D783BB4)
 I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
 I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
-I (.\Hardware\OLED.h)(0x672827E6)
-I (.\Hardware\OLED_Data.h)(0x6729CEDF)
-I (.\Hardware\timer.h)(0x673B0713)
-I (.\Hardware\TPL0501.h)(0x677D3676)
-I (.\Hardware\DAC53401.h)(0x677E1D08)
-I (.\System\Delay.h)(0x6130920D)
-I (.\System\Store.h)(0x678EFC40)
-I (.\Hardware\Power_probe.h)(0x6784F7CA)
-I (.\Hardware\Serial.h)(0x6763C846)
-I (.\Hardware\Device.h)(0x68391322)
-I (.\Hardware\DAC53401_Reg.h)(0x65A2BEE3)
+I (.\Hardware\OLED.h)(0x672827E8)
+I (.\Hardware\OLED_Data.h)(0x6729CEE0)
+I (.\Hardware\timer.h)(0x673B0714)
+I (.\Hardware\TPL0501.h)(0x677D3678)
+I (.\Hardware\DAC53401.h)(0x677E1D0A)
+I (.\System\Delay.h)(0x6130920E)
+I (.\System\Store.h)(0x678EFC42)
+I (.\Hardware\Key.h)(0x68C8CCB8)
+I (.\Hardware\Power_probe.h)(0x6784F7CC)
+I (.\Hardware\Serial.h)(0x68C7EF21)
+I (.\Hardware\Device.h)(0x68391324)
+I (.\Hardware\RTC.h)(0x68C7EF21)
+I (.\Hardware\DAC53401_Reg.h)(0x65A2BEE4)
 F (.\User\stm32f10x_conf.h)(0x4D99A59E)()
-F (.\User\stm32f10x_it.c)(0x67CA8D45)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\stm32f10x_it.o --omf_browse .\objects\stm32f10x_it.crf --depend .\objects\stm32f10x_it.d)
+F (.\User\stm32f10x_it.c)(0x68C8CA30)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\stm32f10x_it.o --omf_browse .\objects\stm32f10x_it.crf --depend .\objects\stm32f10x_it.d)
 I (User\stm32f10x_it.h)(0x4D99A59E)
 I (.\start\stm32f10x.h)(0x4D783CB4)
 I (.\start\core_cm3.h)(0x4D523B58)
@@ -797,8 +799,9 @@ I (.\Library\stm32f10x_tim.h)(0x4D783BB4)
 I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
 I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
+I (.\Hardware\RTC.h)(0x68C7EF21)
 F (.\User\stm32f10x_it.h)(0x4D99A59E)()
-F (.\System\Delay.c)(0x6130920E)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\delay.o --omf_browse .\objects\delay.crf --depend .\objects\delay.d)
+F (.\System\Delay.c)(0x61309210)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\delay.o --omf_browse .\objects\delay.crf --depend .\objects\delay.d)
 I (.\start\stm32f10x.h)(0x4D783CB4)
 I (.\start\core_cm3.h)(0x4D523B58)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
@@ -827,8 +830,8 @@ I (.\Library\stm32f10x_tim.h)(0x4D783BB4)
 I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
 I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
-F (.\System\Delay.h)(0x6130920D)()
-F (.\Hardware\Timer.c)(0x67C961B3)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\timer.o --omf_browse .\objects\timer.crf --depend .\objects\timer.d)
+F (.\System\Delay.h)(0x6130920E)()
+F (.\Hardware\Timer.c)(0x67C961B4)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\timer.o --omf_browse .\objects\timer.crf --depend .\objects\timer.d)
 I (.\start\stm32f10x.h)(0x4D783CB4)
 I (.\start\core_cm3.h)(0x4D523B58)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
@@ -857,8 +860,8 @@ I (.\Library\stm32f10x_tim.h)(0x4D783BB4)
 I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
 I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
-F (.\Hardware\Timer.h)(0x673B0713)()
-F (.\System\MyFLASH.c)(0x677FCDE5)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\myflash.o --omf_browse .\objects\myflash.crf --depend .\objects\myflash.d)
+F (.\Hardware\Timer.h)(0x673B0714)()
+F (.\System\MyFLASH.c)(0x677FCDE6)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\myflash.o --omf_browse .\objects\myflash.crf --depend .\objects\myflash.d)
 I (.\start\stm32f10x.h)(0x4D783CB4)
 I (.\start\core_cm3.h)(0x4D523B58)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
@@ -887,8 +890,8 @@ I (.\Library\stm32f10x_tim.h)(0x4D783BB4)
 I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
 I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
-F (.\System\MyFLASH.h)(0x6527BCC7)()
-F (.\System\Store.c)(0x6784B423)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\store.o --omf_browse .\objects\store.crf --depend .\objects\store.d)
+F (.\System\MyFLASH.h)(0x6527BCC8)()
+F (.\System\Store.c)(0x6784B424)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\store.o --omf_browse .\objects\store.crf --depend .\objects\store.d)
 I (.\start\stm32f10x.h)(0x4D783CB4)
 I (.\start\core_cm3.h)(0x4D523B58)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
@@ -917,10 +920,10 @@ I (.\Library\stm32f10x_tim.h)(0x4D783BB4)
 I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
 I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
-I (System\MyFLASH.h)(0x6527BCC7)
-I (System\Store.h)(0x678EFC40)
-F (.\System\Store.h)(0x678EFC40)()
-F (.\Hardware\OLED.c)(0x659FF423)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\oled.o --omf_browse .\objects\oled.crf --depend .\objects\oled.d)
+I (System\MyFLASH.h)(0x6527BCC8)
+I (System\Store.h)(0x678EFC42)
+F (.\System\Store.h)(0x678EFC42)()
+F (.\Hardware\OLED.c)(0x659FF424)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\oled.o --omf_browse .\objects\oled.crf --depend .\objects\oled.d)
 I (.\start\stm32f10x.h)(0x4D783CB4)
 I (.\start\core_cm3.h)(0x4D523B58)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
@@ -949,15 +952,15 @@ I (.\Library\stm32f10x_tim.h)(0x4D783BB4)
 I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
 I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
-I (Hardware\OLED.h)(0x672827E6)
-I (Hardware\OLED_Data.h)(0x6729CEDF)
-I (Hardware\timer.h)(0x673B0713)
+I (Hardware\OLED.h)(0x672827E8)
+I (Hardware\OLED_Data.h)(0x6729CEE0)
+I (Hardware\timer.h)(0x673B0714)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\string.h)(0x6025237E)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\math.h)(0x60252378)
-I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdio.h)(0x6896C3C1)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdarg.h)(0x60252376)
-F (.\Hardware\OLED.h)(0x672827E6)()
-F (.\Hardware\MySPI.c)(0x677BCFC1)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\myspi.o --omf_browse .\objects\myspi.crf --depend .\objects\myspi.d)
+F (.\Hardware\OLED.h)(0x672827E8)()
+F (.\Hardware\MySPI.c)(0x677BCFC2)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\myspi.o --omf_browse .\objects\myspi.crf --depend .\objects\myspi.d)
 I (.\start\stm32f10x.h)(0x4D783CB4)
 I (.\start\core_cm3.h)(0x4D523B58)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
@@ -986,9 +989,9 @@ I (.\Library\stm32f10x_tim.h)(0x4D783BB4)
 I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
 I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
-I (.\System\Delay.h)(0x6130920D)
-F (.\Hardware\MySPI.h)(0x671C7C3B)()
-F (.\Hardware\TPL0501.c)(0x677E1CB0)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\tpl0501.o --omf_browse .\objects\tpl0501.crf --depend .\objects\tpl0501.d)
+I (.\System\Delay.h)(0x6130920E)
+F (.\Hardware\MySPI.h)(0x671C7C3C)()
+F (.\Hardware\TPL0501.c)(0x677E1CB2)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\tpl0501.o --omf_browse .\objects\tpl0501.crf --depend .\objects\tpl0501.d)
 I (.\start\stm32f10x.h)(0x4D783CB4)
 I (.\start\core_cm3.h)(0x4D523B58)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
@@ -1017,12 +1020,12 @@ I (.\Library\stm32f10x_tim.h)(0x4D783BB4)
 I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
 I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
-I (Hardware\MySPI.h)(0x671C7C3B)
-I (.\System\Delay.h)(0x6130920D)
-I (Hardware\Timer.h)(0x673B0713)
-F (.\Hardware\TPL0501.h)(0x677D3676)()
-F (.\Hardware\DAC53401_Reg.h)(0x65A2BEE3)()
-F (.\Hardware\MyI2C.c)(0x675EA48E)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\myi2c.o --omf_browse .\objects\myi2c.crf --depend .\objects\myi2c.d)
+I (Hardware\MySPI.h)(0x671C7C3C)
+I (.\System\Delay.h)(0x6130920E)
+I (Hardware\Timer.h)(0x673B0714)
+F (.\Hardware\TPL0501.h)(0x677D3678)()
+F (.\Hardware\DAC53401_Reg.h)(0x65A2BEE4)()
+F (.\Hardware\MyI2C.c)(0x675EA490)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\myi2c.o --omf_browse .\objects\myi2c.crf --depend .\objects\myi2c.d)
 I (.\start\stm32f10x.h)(0x4D783CB4)
 I (.\start\core_cm3.h)(0x4D523B58)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
@@ -1051,26 +1054,26 @@ I (.\Library\stm32f10x_tim.h)(0x4D783BB4)
 I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
 I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
-I (.\System\Delay.h)(0x6130920D)
-F (.\Hardware\MyI2C.h)(0x671C6D36)()
-F (.\Hardware\OLED_Data.h)(0x6729CEDF)()
-F (.\Hardware\OLED_Data_ASCII.c)(0x659C65D0)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\oled_data_ascii.o --omf_browse .\objects\oled_data_ascii.crf --depend .\objects\oled_data_ascii.d)
-I (Hardware\OLED_Data.h)(0x6729CEDF)
+I (.\System\Delay.h)(0x6130920E)
+F (.\Hardware\MyI2C.h)(0x671C6D38)()
+F (.\Hardware\OLED_Data.h)(0x6729CEE0)()
+F (.\Hardware\OLED_Data_ASCII.c)(0x659C65D2)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\oled_data_ascii.o --omf_browse .\objects\oled_data_ascii.crf --depend .\objects\oled_data_ascii.d)
+I (Hardware\OLED_Data.h)(0x6729CEE0)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
-F (.\Hardware\OLED_Data_Hanzi.c)(0x673B09A6)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\oled_data_hanzi.o --omf_browse .\objects\oled_data_hanzi.crf --depend .\objects\oled_data_hanzi.d)
-I (.\Hardware\OLED_Data.h)(0x6729CEDF)
+F (.\Hardware\OLED_Data_Hanzi.c)(0x673B09A8)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\oled_data_hanzi.o --omf_browse .\objects\oled_data_hanzi.crf --depend .\objects\oled_data_hanzi.d)
+I (.\Hardware\OLED_Data.h)(0x6729CEE0)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
-F (.\Hardware\OLED_Data_Image.c)(0x67616626)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\oled_data_image.o --omf_browse .\objects\oled_data_image.crf --depend .\objects\oled_data_image.d)
-I (.\Hardware\OLED_Data.h)(0x6729CEDF)
+F (.\Hardware\OLED_Data_Image.c)(0x67616628)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\oled_data_image.o --omf_browse .\objects\oled_data_image.crf --depend .\objects\oled_data_image.d)
+I (.\Hardware\OLED_Data.h)(0x6729CEE0)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
-F (.\Hardware\OLED_Patch_byAdam.c)(0x659FFBC4)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\oled_patch_byadam.o --omf_browse .\objects\oled_patch_byadam.crf --depend .\objects\oled_patch_byadam.d)
+F (.\Hardware\OLED_Patch_byAdam.c)(0x659FFBC6)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\oled_patch_byadam.o --omf_browse .\objects\oled_patch_byadam.crf --depend .\objects\oled_patch_byadam.d)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\string.h)(0x6025237E)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\math.h)(0x60252378)
-I (Hardware\OLED.h)(0x672827E6)
+I (Hardware\OLED.h)(0x672827E8)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
-I (Hardware\OLED_Data.h)(0x6729CEDF)
-I (Hardware\timer.h)(0x673B0713)
-F (.\Hardware\Power_probe.c)(0x67C84220)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\power_probe.o --omf_browse .\objects\power_probe.crf --depend .\objects\power_probe.d)
+I (Hardware\OLED_Data.h)(0x6729CEE0)
+I (Hardware\timer.h)(0x673B0714)
+F (.\Hardware\Power_probe.c)(0x68C8CCB8)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\power_probe.o --omf_browse .\objects\power_probe.crf --depend .\objects\power_probe.d)
 I (.\start\stm32f10x.h)(0x4D783CB4)
 I (.\start\core_cm3.h)(0x4D523B58)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
@@ -1099,9 +1102,10 @@ I (.\Library\stm32f10x_tim.h)(0x4D783BB4)
 I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
 I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
-I (.\System\Delay.h)(0x6130920D)
-F (.\Hardware\Power_probe.h)(0x6784F7CA)()
-F (.\Hardware\Serial.c)(0x680B49B2)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\serial.o --omf_browse .\objects\serial.crf --depend .\objects\serial.d)
+I (.\System\Delay.h)(0x6130920E)
+I (Hardware\Key.h)(0x68C8CCB8)
+F (.\Hardware\Power_probe.h)(0x6784F7CC)()
+F (.\Hardware\Serial.c)(0x68C7EF22)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\serial.o --omf_browse .\objects\serial.crf --depend .\objects\serial.d)
 I (.\start\stm32f10x.h)(0x4D783CB4)
 I (.\start\core_cm3.h)(0x4D523B58)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
@@ -1130,15 +1134,16 @@ I (.\Library\stm32f10x_tim.h)(0x4D783BB4)
 I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
 I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
-I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdio.h)(0x60252374)
+I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdio.h)(0x6896C3C1)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdarg.h)(0x60252376)
-I (.\System\Store.h)(0x678EFC40)
-I (.\System\MyFLASH.h)(0x6527BCC7)
-I (.\System\Delay.h)(0x6130920D)
-I (Hardware\Serial.h)(0x6763C846)
-I (Hardware\Device.h)(0x68391322)
-F (.\Hardware\Serial.h)(0x6763C846)()
-F (.\Hardware\Device.c)(0x6839190B)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\device.o --omf_browse .\objects\device.crf --depend .\objects\device.d)
+I (.\System\Store.h)(0x678EFC42)
+I (.\System\MyFLASH.h)(0x6527BCC8)
+I (.\System\Delay.h)(0x6130920E)
+I (Hardware\Serial.h)(0x68C7EF21)
+I (Hardware\Device.h)(0x68391324)
+I (Hardware\RTC.h)(0x68C7EF21)
+F (.\Hardware\Serial.h)(0x68C7EF21)()
+F (.\Hardware\Device.c)(0x68C8CA33)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\device.o --omf_browse .\objects\device.crf --depend .\objects\device.d)
 I (.\start\stm32f10x.h)(0x4D783CB4)
 I (.\start\core_cm3.h)(0x4D523B58)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
@@ -1167,18 +1172,18 @@ I (.\Library\stm32f10x_tim.h)(0x4D783BB4)
 I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
 I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
-I (Hardware\Serial.h)(0x6763C846)
-I (Hardware\Device.h)(0x68391322)
-I (Hardware\Timer.h)(0x673B0713)
-I (Hardware\Power_probe.h)(0x6784F7CA)
-I (Hardware\DAC53401.h)(0x677E1D08)
-I (Hardware\DAC53401_Reg.h)(0x65A2BEE3)
-I (Hardware\TPL0501.h)(0x677D3676)
-I (.\System\Store.h)(0x678EFC40)
-I (.\System\MyFLASH.h)(0x6527BCC7)
-I (.\System\Delay.h)(0x6130920D)
-F (.\Hardware\Device.h)(0x68391322)()
-F (.\Hardware\DAC53401.c)(0x6785EBF4)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\dac53401.o --omf_browse .\objects\dac53401.crf --depend .\objects\dac53401.d)
+I (Hardware\Serial.h)(0x68C7EF21)
+I (Hardware\Device.h)(0x68391324)
+I (Hardware\Timer.h)(0x673B0714)
+I (Hardware\Power_probe.h)(0x6784F7CC)
+I (Hardware\DAC53401.h)(0x677E1D0A)
+I (Hardware\DAC53401_Reg.h)(0x65A2BEE4)
+I (Hardware\TPL0501.h)(0x677D3678)
+I (.\System\Store.h)(0x678EFC42)
+I (.\System\MyFLASH.h)(0x6527BCC8)
+I (.\System\Delay.h)(0x6130920E)
+F (.\Hardware\Device.h)(0x68391324)()
+F (.\Hardware\DAC53401.c)(0x6785EBF6)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\dac53401.o --omf_browse .\objects\dac53401.crf --depend .\objects\dac53401.d)
 I (.\start\stm32f10x.h)(0x4D783CB4)
 I (.\start\core_cm3.h)(0x4D523B58)
 I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
@@ -1207,10 +1212,79 @@ I (.\Library\stm32f10x_tim.h)(0x4D783BB4)
 I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
 I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
-I (Hardware\MyI2C.h)(0x671C6D36)
-I (Hardware\DAC53401_Reg.h)(0x65A2BEE3)
-I (Hardware\Timer.h)(0x673B0713)
-I (.\System\Delay.h)(0x6130920D)
-F (.\Hardware\DAC53401.h)(0x677E1D08)()
-F (.\Hardware\Key.c)(0x677D3711)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\key.o --omf_browse .\objects\key.crf --depend .\objects\key.d)
-F (.\Hardware\Key.h)(0x677D371B)()
+I (Hardware\MyI2C.h)(0x671C6D38)
+I (Hardware\DAC53401_Reg.h)(0x65A2BEE4)
+I (Hardware\Timer.h)(0x673B0714)
+I (.\System\Delay.h)(0x6130920E)
+F (.\Hardware\DAC53401.h)(0x677E1D0A)()
+F (.\Hardware\Key.c)(0x68C8CCB8)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\key.o --omf_browse .\objects\key.crf --depend .\objects\key.d)
+I (.\start\stm32f10x.h)(0x4D783CB4)
+I (.\start\core_cm3.h)(0x4D523B58)
+I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (.\start\system_stm32f10x.h)(0x4D783CAA)
+I (.\User\stm32f10x_conf.h)(0x4D99A59E)
+I (.\Library\stm32f10x_adc.h)(0x4D783BB4)
+I (.\Library\stm32f10x_bkp.h)(0x4D783BB4)
+I (.\Library\stm32f10x_can.h)(0x4D783BB4)
+I (.\Library\stm32f10x_cec.h)(0x4D783BB4)
+I (.\Library\stm32f10x_crc.h)(0x4D783BB4)
+I (.\Library\stm32f10x_dac.h)(0x4D783BB4)
+I (.\Library\stm32f10x_dbgmcu.h)(0x4D783BB4)
+I (.\Library\stm32f10x_dma.h)(0x4D783BB4)
+I (.\Library\stm32f10x_exti.h)(0x4D783BB4)
+I (.\Library\stm32f10x_flash.h)(0x4D783BB4)
+I (.\Library\stm32f10x_fsmc.h)(0x4D783BB4)
+I (.\Library\stm32f10x_gpio.h)(0x4D783BB4)
+I (.\Library\stm32f10x_i2c.h)(0x4D783BB4)
+I (.\Library\stm32f10x_iwdg.h)(0x4D783BB4)
+I (.\Library\stm32f10x_pwr.h)(0x4D783BB4)
+I (.\Library\stm32f10x_rcc.h)(0x4D783BB4)
+I (.\Library\stm32f10x_rtc.h)(0x4D783BB4)
+I (.\Library\stm32f10x_sdio.h)(0x4D783BB4)
+I (.\Library\stm32f10x_spi.h)(0x4D783BB4)
+I (.\Library\stm32f10x_tim.h)(0x4D783BB4)
+I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
+I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
+I (.\Library\misc.h)(0x4D783BB4)
+I (.\System\Delay.h)(0x6130920E)
+I (Hardware\Serial.h)(0x68C7EF21)
+I (Hardware\Device.h)(0x68391324)
+I (Hardware\DAC53401.h)(0x677E1D0A)
+I (Hardware\TPL0501.h)(0x677D3678)
+I (Hardware\DAC53401_Reg.h)(0x65A2BEE4)
+F (.\Hardware\Key.h)(0x68C8CCB8)()
+F (.\Hardware\RTC.c)(0x68C7EF20)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Library -I .\start -I .\User -I .\System -I .\Hardware -I .\menu --no-multibyte-chars-ID:\work_soft\Keil537\pack\Keil\STM32F1xx_DFP\2.4.0\Device\Include-D__UVISION_VERSION="537" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER-o .\objects\rtc.o --omf_browse .\objects\rtc.crf --depend .\objects\rtc.d)
+I (.\start\stm32f10x.h)(0x4D783CB4)
+I (.\start\core_cm3.h)(0x4D523B58)
+I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdint.h)(0x6025237E)
+I (.\start\system_stm32f10x.h)(0x4D783CAA)
+I (.\User\stm32f10x_conf.h)(0x4D99A59E)
+I (.\Library\stm32f10x_adc.h)(0x4D783BB4)
+I (.\Library\stm32f10x_bkp.h)(0x4D783BB4)
+I (.\Library\stm32f10x_can.h)(0x4D783BB4)
+I (.\Library\stm32f10x_cec.h)(0x4D783BB4)
+I (.\Library\stm32f10x_crc.h)(0x4D783BB4)
+I (.\Library\stm32f10x_dac.h)(0x4D783BB4)
+I (.\Library\stm32f10x_dbgmcu.h)(0x4D783BB4)
+I (.\Library\stm32f10x_dma.h)(0x4D783BB4)
+I (.\Library\stm32f10x_exti.h)(0x4D783BB4)
+I (.\Library\stm32f10x_flash.h)(0x4D783BB4)
+I (.\Library\stm32f10x_fsmc.h)(0x4D783BB4)
+I (.\Library\stm32f10x_gpio.h)(0x4D783BB4)
+I (.\Library\stm32f10x_i2c.h)(0x4D783BB4)
+I (.\Library\stm32f10x_iwdg.h)(0x4D783BB4)
+I (.\Library\stm32f10x_pwr.h)(0x4D783BB4)
+I (.\Library\stm32f10x_rcc.h)(0x4D783BB4)
+I (.\Library\stm32f10x_rtc.h)(0x4D783BB4)
+I (.\Library\stm32f10x_sdio.h)(0x4D783BB4)
+I (.\Library\stm32f10x_spi.h)(0x4D783BB4)
+I (.\Library\stm32f10x_tim.h)(0x4D783BB4)
+I (.\Library\stm32f10x_usart.h)(0x4D783BB4)
+I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
+I (.\Library\misc.h)(0x4D783BB4)
+I (Hardware\RTC.h)(0x68C7EF21)
+I (Hardware\Serial.h)(0x68C7EF21)
+I (.\System\Delay.h)(0x6130920E)
+I (D:\work_soft\Keil537\core\ARM\ARMCC\include\stdio.h)(0x6896C3C1)
+I (D:\work_soft\Keil537\core\ARM\ARMCC\include\string.h)(0x6025237E)
+F (.\Hardware\RTC.h)(0x68C7EF21)()

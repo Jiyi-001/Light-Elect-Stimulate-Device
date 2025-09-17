@@ -23,6 +23,7 @@
 
 /* Includes ------------------------------------------------------------------*/
 #include "stm32f10x_it.h"
+#include "RTC.h"
 
 /** @addtogroup STM32F10x_StdPeriph_Template
   * @{
@@ -55,8 +56,8 @@ void NMI_Handler(void)
   */
 void HardFault_Handler(void)
 {
-	volatile uint32_t cfsr = SCB->CFSR;  // ¹ÊÕÏ×´Ì¬¼Ä´æÆ÷
-  volatile uint32_t bfar = SCB->BFAR;  // ×ÜÏß´íÎóµØÖ·£¨Èç¹ûÓĞĞ§£©
+	volatile uint32_t cfsr = SCB->CFSR;  // ï¿½ï¿½ï¿½ï¿½×´Ì¬ï¿½Ä´ï¿½ï¿½ï¿½
+  volatile uint32_t bfar = SCB->BFAR;  // ï¿½ï¿½ï¿½ß´ï¿½ï¿½ï¿½ï¿½Ö·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ğ§ï¿½ï¿½
   /* Go to infinite loop when Hard Fault exception occurs */
   while (1)
   {
@@ -153,6 +154,23 @@ void SysTick_Handler(void)
 /*void PPP_IRQHandler(void)
 {
 }*/
+
+/**
+  * @brief  This function handles TIM6 global interrupt request.
+  * @param  None
+  * @retval None
+  */
+void TIM6_IRQHandler(void)
+{
+    if (TIM_GetITStatus(TIM6, TIM_IT_Update) != RESET)
+    {
+        // æ¸…é™¤ä¸­æ–­æ ‡å¿—
+        TIM_ClearITPendingBit(TIM6, TIM_IT_Update);
+        
+        // ç›´æ¥æ›´æ–°RTCæ—¶é—´ï¼ˆæ¯1ç§’ä¸­æ–­ä¸€æ¬¡ï¼‰
+        RTC_IncrementTime();
+    }
+}
 
 /**
   * @}

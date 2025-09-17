@@ -1,5 +1,6 @@
 #include "stm32f10x.h"                  // Device header
 #include "Delay.h"
+#include "Key.h"
 
 void Powerprobe_Init(void)	
 {
@@ -120,6 +121,7 @@ uint8_t Power_Num(void)
 
 void EXTI15_10_IRQHandler(void)
 {
+	// 处理PC10中断（原有功能）
 	if(EXTI_GetITStatus(EXTI_Line10)==SET)
 	{
 	    Delay_s(1);
@@ -128,5 +130,11 @@ void EXTI15_10_IRQHandler(void)
 			GPIO_ResetBits(GPIOC,GPIO_Pin_11);
 		}
 		EXTI_ClearITPendingBit(EXTI_Line10);      
+	}
+	
+	// 处理PB15按键中断（新增功能）
+	if(EXTI_GetITStatus(EXTI_Line15)==SET)
+	{
+		Key_EXTI15_Handler();
 	}
 }

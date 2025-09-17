@@ -5,10 +5,11 @@
 #include "Delay.h"
 #include "Store.h"
 //串口版无需按键   但占用按键的定时器
-//#include "Key.h"
+#include "Key.h"
 #include "Power_probe.h"
 #include "Serial.h"
 #include "Device.h"
+#include "RTC.h"
 #include "DAC53401_Reg.h"
 #include "Timer.h"
 
@@ -43,6 +44,7 @@ int main(void)
 	Powerprobe_Init();
 	MalfunctionCheck_Init();
 	Store_Init();
+	RTC_Init();  // 初始化RTC
 	DAC53401_Init();
 	TPL0501_Init();
 	GPIO_ResetBits(GPIOC,GPIO_Pin_11);
@@ -51,8 +53,9 @@ int main(void)
 	Delay_ms(1);
 	TIM2_Init();
 	TIM4_Init();
-	TIM3_Init();
+    TIM3_Init();
     TIM5_Init();
+	Key_Init();  // 初始化PB15按键
 	DAC53401_WriteReg_Channel1(0xD1,0x01,0xE0);
 	DAC53401_WriteReg_Channel2(0xD1,0x01,0xE0);
 	for(uint8_t i=0;i<128;i++)
@@ -62,6 +65,15 @@ int main(void)
             Flash_order++;
 		}
 	}
+	
+	// 显示启动信息和当前时间
+	Serial_SendString("System started successfully!\n");
+	char timeStr[30];
+	RTC_GetDateString(timeStr);
+	Serial_SendString("Current time: ");
+	Serial_SendString(timeStr);
+	Serial_SendString("\n");
+	
     while(1)
 {
 	if(OverFlow == 1)
@@ -75,6 +87,10 @@ int main(void)
        	    TIM_Cmd(TIM4,DISABLE);
 			Count_1s = 0; 
 			Channel_select = 0;
+			
+			// 发送治疗结束时间
+			Send_Treatment_End_Time();
+			
 			Serial_SendString("Treatment has ended\n");
     	    Serial_SendString("Waiting for command...\n");
 			state_flag = 1;

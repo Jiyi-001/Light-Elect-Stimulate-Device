@@ -34,14 +34,24 @@ extern uint8_t Time_out;
 extern uint8_t Flash_order;
 void Send_ID(void)
 {
+    // 读取STM32F103的唯一ID
+    uint32_t uniqueID[3];
+    uniqueID[0] = *(uint32_t*)(0x1FFFF7E8);  // 低32位
+    uniqueID[1] = *(uint32_t*)(0x1FFFF7EC);  // 中32位
+    uniqueID[2] = *(uint32_t*)(0x1FFFF7F0);  // 高32位
+    
+    // 发送固定前缀
     Serial_SendByte(0xAB);
-	Serial_SendByte(0xCD);
-	Serial_SendByte(0xEF);
-	Serial_SendByte(0x01);
-	Serial_SendByte(0x00);
-	Serial_SendByte(Device_ID);
-	Serial_SendByte(0xDC);
-	Serial_SendByte(0xBA);
+    Serial_SendByte(0xCD);
+    Serial_SendByte(0xEF);
+    Serial_SendByte(0x01);
+    
+    // 发送唯一ID（12字节）
+    Serial_SendArray((uint8_t*)uniqueID, 12);
+    
+    // 发送固定后缀
+    Serial_SendByte(0xDC);
+    Serial_SendByte(0xBA);
 }
 
 void Device_state(void)
@@ -126,7 +136,7 @@ void Mode_Set(void)
 		TIM_ClearFlag(TIM5,TIM_FLAG_Update);
         TIM_Cmd(TIM5,ENABLE);
 	}
-	Serial_SendString("\nLight Timer ready!");
+	Serial_SendString("\nLight ready!");
     //电刺激输出
     if(Frequency_Electic == 1)
 	{
@@ -149,7 +159,7 @@ void Mode_Set(void)
     	TIM_Cmd(TIM3,ENABLE);
 
 	}
-	Serial_SendString("\nElect Timer ready!");
+	Serial_SendString("\nElect ready!");
 	if(Time_out != 0)
 	{
 		total_Count = Time_out * 60;
@@ -168,6 +178,9 @@ void Mode_Set(void)
 	state_flag = 3;
 //刺激开始的标志，可以在这里写
 
+	// 发送治疗开始时间
+	Send_Treatment_Start_Time();
+
 //开启开路检测
 	TIM_Cmd(TIM2,ENABLE);
 }
@@ -184,8 +197,15 @@ uint8_t OverFlow_Flag(void)
 
 void Data_Clear(void)
 {
+    // 1. 执行数据清除
     Store_Clear();
-	Flash_order = 1;
+    Flash_order = 1;
+    
+    // 2. 验证清除是否成功
+    uint8_t clear_result = Data_Clear_Validation_Check();
+    
+    // 3. 发送清除结果响应
+    Send_Data_Clear_Response(clear_result);
 }
 
 void TIM3_IRQHandler(void)
@@ -194,8 +214,8 @@ void TIM3_IRQHandler(void)
 	{
 		static volatile uint16_t count_Elect;
 		count_Elect++;
-		Serial_SendByte(count_Elect>>8);
-		Serial_SendByte(count_Elect);
+		// Serial_SendByte(count_Elect>>8);  // 注释掉调试输出
+		// Serial_SendByte(count_Elect);
 		static volatile uint8_t ElectWave_flag = 0;
 		TIM_ClearITPendingBit(TIM3, TIM_IT_Update);
 		if(ElectWave_flag == 0)
@@ -235,8 +255,8 @@ void TIM5_IRQHandler(void)
 	{
 		static volatile uint8_t LightWave_flag = 0;
 		count_light++;
-		Serial_SendByte(count_light>>8);
-		Serial_SendByte(count_light);
+		// Serial_SendByte(count_light>>8);  // 注释掉调试输出
+		// Serial_SendByte(count_light);
 		TIM_ClearITPendingBit(TIM5, TIM_IT_Update);
 		if(LightWave_flag == 0)
 		{

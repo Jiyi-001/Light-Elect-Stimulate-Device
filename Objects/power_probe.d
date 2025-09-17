@@ -29,3 +29,4 @@
 .\objects\power_probe.o: .\Library\stm32f10x_wwdg.h
 .\objects\power_probe.o: .\Library\misc.h
 .\objects\power_probe.o: .\System\Delay.h
+.\objects\power_probe.o: Hardware\Key.h

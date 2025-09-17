@@ -35,7 +35,9 @@
 .\objects\main.o: .\Hardware\DAC53401.h
 .\objects\main.o: .\System\Delay.h
 .\objects\main.o: .\System\Store.h
+.\objects\main.o: .\Hardware\Key.h
 .\objects\main.o: .\Hardware\Power_probe.h
 .\objects\main.o: .\Hardware\Serial.h
 .\objects\main.o: .\Hardware\Device.h
+.\objects\main.o: .\Hardware\RTC.h
 .\objects\main.o: .\Hardware\DAC53401_Reg.h
